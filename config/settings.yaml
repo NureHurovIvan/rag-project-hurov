@@ -1,0 +1,40 @@
+project:
+  name: "rag-project-hurov"
+  author: "Hurov I. H."
+  group: "IPZm-26-3"
+
+dataset:
+  source: "arXiv API (category: cs.CL)"
+  category: "cs.CL"
+  license: "arXiv.org perpetual non-exclusive license / metadata CC0"
+  max_documents: 1000
+  min_text_length: 100
+  raw_path: "data/raw/arxiv_cs_cl.jsonl"
+  chunks_path: "data/chunks.jsonl"
+
+chunking:
+  chunk_size_words: 250
+  overlap_words: 40
+
+embeddings:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  dimension: 384
+  batch_size: 64
+  index_dir: "data/index"
+  index_file: "data/index/faiss_flat_ip.index"
+  metadata_file: "data/index/metadata.jsonl"
+
+retrieval:
+  top_k: 5
+  rrf_k: 60
+
+generation:
+  provider: "gemini"  # "gemini" (Google AI Studio free tier) or "ollama"
+  gemini_model: "gemini-2.0-flash"
+  ollama_model: "qwen2.5:7b"
+  temperature: 0.2
+  max_retries: 1
+
+evaluation:
+  eval_set_path: "tests/eval-set.jsonl"
+  gold_set_path: "tests/gold-set.jsonl"

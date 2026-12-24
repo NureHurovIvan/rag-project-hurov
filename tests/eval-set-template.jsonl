@@ -1,0 +1,3 @@
+{"id": "E01", "query": "How does retrieval-augmented generation reduce factual hallucinations?", "relevant_chunk_ids": ["FILL_FROM_data/chunks.jsonl"]}
+{"id": "E02", "query": "What role does reranking play in dense-sparse hybrid search?", "relevant_chunk_ids": ["FILL_FROM_data/chunks.jsonl"]}
+{"id": "E03", "query": "Which benchmarks evaluate long-context language models?", "relevant_chunk_ids": ["FILL_FROM_data/chunks.jsonl"]}

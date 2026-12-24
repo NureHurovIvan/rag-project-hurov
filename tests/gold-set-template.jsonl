@@ -1,0 +1,4 @@
+{"id": "G01", "type": "simple", "query": "What dataset or task does the paper evaluate?", "relevant_chunk_ids": ["FILL_FROM_data/chunks.jsonl"]}
+{"id": "G02", "type": "complex", "query": "Compare two retrieval optimization strategies described in the corpus.", "relevant_chunk_ids": ["FILL_1", "FILL_2"]}
+{"id": "G03", "type": "negative", "query": "What is the recipe for pistachio ice cream?", "relevant_chunk_ids": []}
+{"id": "G04", "type": "negative", "query": "Who won the 1998 FIFA World Cup?", "relevant_chunk_ids": []}
